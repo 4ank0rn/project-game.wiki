@@ -1,4 +1,4 @@
-# concept
+# Concept
 ตัวเกมได้แรงบันดาลใจมาจากสถานการณ์โรคระบาดโควิด-19 ในปัจจุบันและเกม pacman
 
 ![covid-vaccine](https://user-images.githubusercontent.com/110962972/192557376-d558cdf0-2862-4960-a19b-7fa81b1e5139.jpg)
